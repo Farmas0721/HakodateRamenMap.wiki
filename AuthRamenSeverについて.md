@@ -1,5 +1,6 @@
 # 使い方
-`class ViewController: UITabBarController {
+`
+class ViewController: UITabBarController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -9,7 +10,8 @@
     }
 
 
-}`
+}
+`
 
 # ramenStoreModel
 ramenStoreModel(id: Int) -> Array<RamenStoreModel>
